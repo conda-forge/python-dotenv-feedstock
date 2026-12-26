@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "1.2.4"
+  version: "1.2.5"
   python_check_max: "3.14"
 
 recipe:
@@ -11,7 +11,7 @@ recipe:
 
 source:
   url: https://pypi.org/packages/source/p/python-dotenv/python_dotenv-${{ version }}.tar.gz
-  sha256: f0d53e69935a851c0dcc78f3ab7aaccd8cabef0b92382b576b824212902873c0
+  sha256: 1167a9181eac99aaee333b23145ef2c9c4f616bb079738aa7f4ccd2bbcaac245
 
 build:
   number: 0
